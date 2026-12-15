@@ -7,6 +7,10 @@ A TradingView-style charting terminal for US stocks, powered by Interactive Brok
 - **Features:** candlestick charts for US stocks, live streaming candles while the market is open, indicators, drawing tools, a clickable strategy backtester with a parameter menu, a scanner watchlist, and a 60-second auto-refresh on the open chart
 
 ---
+## Running Display
+![alt](https://github.com/MoSolver/IBKRStockTerminal/blob/main/images/demo.png)
+---
+---
 
 ## Project structure
 
